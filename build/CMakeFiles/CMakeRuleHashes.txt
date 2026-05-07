@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+2c3a2ab7ba4e3aca0f0e17984734c72b external/protos/store.pb.cc
